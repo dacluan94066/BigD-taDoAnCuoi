@@ -1,0 +1,36 @@
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Tool and application caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.streamlit/cache/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.swp
+
+# Large local source datasets
+data/*.parquet
+
+# Spark local runtime artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Spark-generated dashboard outputs
+dashboard_data/**/part-*
+dashboard_data/**/_SUCCESS
+dashboard_data/**/*.crc
+dashboard_data/metrics.json
+
+# Local backups and report files
+/dashboard_data_backup/
+/.report_work/
+/Bao_cao_do_an_Big_Data_Taxi.docx
